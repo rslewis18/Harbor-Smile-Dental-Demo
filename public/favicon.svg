@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Harbor Smile Dental mark">
+  <rect width="64" height="64" rx="10" fill="#0f4f63"/>
+  <path d="M21 17c4 0 7 3 11 3s7-3 11-3c7 0 10 6 8 14l-4 15c-1 4-6 4-7 0l-2-7c-1-4-11-4-12 0l-2 7c-1 4-6 4-7 0l-4-15c-2-8 1-14 8-14Z" fill="#f8fbfa"/>
+  <path d="M24 30c5 4 11 4 16 0" fill="none" stroke="#7dcfc8" stroke-width="4" stroke-linecap="round"/>
+</svg>
